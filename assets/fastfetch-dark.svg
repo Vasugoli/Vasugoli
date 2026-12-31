@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="vasu@github fastfetch terminal card">
+  <style>
+    .font {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+    }
+    .prompt { fill: #A97CF8; font-weight: 600; }
+    .cmd { fill: #E6EDF3; }
+    .art { fill: #A97CF8; }
+    .title { fill: #A97CF8; font-weight: 700; }
+    .sep { fill: #484F58; }
+    .key { fill: #79C0FF; font-weight: 600; }
+    .val { fill: #E6EDF3; }
+    .muted { fill: #8B949E; }
+
+    .reveal {
+      opacity: 0;
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    .d1 { animation-delay: 0.25s; }
+    .d2 { animation-delay: 0.45s; }
+    .d3 { animation-delay: 0.60s; }
+    .d4 { animation-delay: 0.72s; }
+    .d5 { animation-delay: 0.84s; }
+    .d6 { animation-delay: 0.96s; }
+    .d7 { animation-delay: 1.08s; }
+    .d8 { animation-delay: 1.20s; }
+    .d9 { animation-delay: 1.32s; }
+    .d10 { animation-delay: 1.48s; }
+    .d11 { animation-delay: 1.70s; }
+
+    .type-cmd {
+      clip-path: inset(0 100% 0 0);
+      animation: typing 0.55s steps(9, end) 0.15s forwards;
+    }
+
+    .cursor {
+      fill: #A97CF8;
+      animation: blink 1s step-end infinite;
+    }
+
+    .art-glow {
+      animation: subtleFloat 4s ease-in-out infinite;
+    }
+
+    .swatch {
+      animation: pulse 3.2s ease-in-out infinite;
+    }
+    .s1 { animation-delay: 0.0s; }
+    .s2 { animation-delay: 0.2s; }
+    .s3 { animation-delay: 0.4s; }
+    .s4 { animation-delay: 0.6s; }
+    .s5 { animation-delay: 0.8s; }
+    .s6 { animation-delay: 1.0s; }
+    .s7 { animation-delay: 1.2s; }
+    .s8 { animation-delay: 1.4s; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes typing {
+      to { clip-path: inset(0 0 0 0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes subtleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="718" height="338" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <rect x="1" y="1" width="718" height="34" rx="10" fill="#161B22"/>
+  <rect x="1" y="20" width="718" height="15" fill="#161B22"/>
+  <line x1="1" y1="35" x2="719" y2="35" stroke="#30363D" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5.5" fill="#FF5F56"/>
+  <circle cx="40" cy="18" r="5.5" fill="#FFBD2E"/>
+  <circle cx="58" cy="18" r="5.5" fill="#27C93F"/>
+  <text x="360" y="22.5" text-anchor="middle" class="font muted" font-size="12">vasu@github — zsh</text>
+
+  <!-- Prompt Line -->
+  <text x="26" y="66" class="font">
+    <tspan class="prompt">vasu@github</tspan><tspan class="muted">:</tspan><tspan fill="#79C0FF">~</tspan><tspan class="muted">$</tspan>
+  </text>
+  <g class="type-cmd">
+    <text x="148" y="66" class="font cmd">fastfetch</text>
+  </g>
+
+  <!-- ASCII Chess King Art -->
+  <g class="art-glow reveal d1" xml:space="preserve">
+    <text x="38" y="106" class="font art">      +</text>
+    <text x="38" y="128" class="font art">    __|__</text>
+    <text x="38" y="150" class="font art">   ( === )</text>
+    <text x="38" y="172" class="font art">    \   /</text>
+    <text x="38" y="194" class="font art">    |   |</text>
+    <text x="38" y="216" class="font art">   /_____\</text>
+    <text x="38" y="238" class="font art">  |_______|</text>
+    <text x="38" y="260" class="font art"> `---------'</text>
+  </g>
+
+  <!-- System / Profile Info -->
+  <g xml:space="preserve">
+    <text x="210" y="106" class="font title reveal d2">vasu@github</text>
+    <text x="210" y="124" class="font sep reveal d2">───────────</text>
+
+    <text x="210" y="148" class="font reveal d3"><tspan class="key">Name</tspan>      <tspan class="muted">:</tspan> <tspan class="val">Goli Vasu</tspan></text>
+    <text x="210" y="170" class="font reveal d4"><tspan class="key">Role</tspan>      <tspan class="muted">:</tspan> <tspan class="val">Full Stack Developer</tspan></text>
+    <text x="210" y="192" class="font reveal d5"><tspan class="key">Education</tspan> <tspan class="muted">:</tspan> <tspan class="val">AIML @ SRKR Engineering College</tspan></text>
+    <text x="210" y="214" class="font reveal d6"><tspan class="key">Focus</tspan>     <tspan class="muted">:</tspan> <tspan class="val">React, Node.js &amp; Clean Web UI</tspan></text>
+    <text x="210" y="236" class="font reveal d7"><tspan class="key">Interests</tspan> <tspan class="muted">:</tspan> <tspan class="val">Chess · Music · Open Source</tspan></text>
+    <text x="210" y="258" class="font reveal d8"><tspan class="key">Editor</tspan>    <tspan class="muted">:</tspan> <tspan class="val">Neovim / VS Code</tspan></text>
+    <text x="210" y="280" class="font reveal d9"><tspan class="key">Status</tspan>    <tspan class="muted">:</tspan> <tspan class="val">Turning caffeine into code</tspan></text>
+  </g>
+
+  <!-- Color Palette Swatches -->
+  <g class="reveal d10">
+    <rect x="210" y="294" width="22" height="12" rx="2" fill="#484F58" class="swatch s1"/>
+    <rect x="236" y="294" width="22" height="12" rx="2" fill="#FF7B72" class="swatch s2"/>
+    <rect x="262" y="294" width="22" height="12" rx="2" fill="#7EE787" class="swatch s3"/>
+    <rect x="288" y="294" width="22" height="12" rx="2" fill="#E3B341" class="swatch s4"/>
+    <rect x="314" y="294" width="22" height="12" rx="2" fill="#79C0FF" class="swatch s5"/>
+    <rect x="340" y="294" width="22" height="12" rx="2" fill="#A97CF8" class="swatch s6"/>
+    <rect x="366" y="294" width="22" height="12" rx="2" fill="#56D4DD" class="swatch s7"/>
+    <rect x="392" y="294" width="22" height="12" rx="2" fill="#E6EDF3" class="swatch s8"/>
+  </g>
+
+  <!-- Bottom Prompt + Blinking Cursor -->
+  <g class="reveal d11">
+    <text x="26" y="318" class="font">
+      <tspan class="prompt">vasu@github</tspan><tspan class="muted">:</tspan><tspan fill="#79C0FF">~</tspan><tspan class="muted">$</tspan>
+    </text>
+    <rect x="148" y="305" width="8" height="15" rx="1" class="cursor"/>
+  </g>
+</svg>
