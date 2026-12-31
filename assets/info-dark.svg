@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 408" width="540" height="408" role="img" aria-label="vasu@github profile and tech stack">
+  <style>
+    .font {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    .title { fill: #A97CF8; font-weight: 700; font-size: 15px; }
+    .sep { fill: #484F58; }
+    .key { fill: #79C0FF; font-weight: 600; }
+    .val { fill: #E6EDF3; }
+    .muted { fill: #8B949E; }
+  </style>
+
+  <defs>
+    <clipPath id="c1"><rect x="0" y="10" width="0" height="24"><animate attributeName="width" from="0" to="130" begin="0.10s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c2"><rect x="0" y="34" width="0" height="20"><animate attributeName="width" from="0" to="130" begin="0.38s" dur="0.16s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="58" width="0" height="24"><animate attributeName="width" from="0" to="210" begin="0.56s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c4"><rect x="0" y="82" width="0" height="24"><animate attributeName="width" from="0" to="290" begin="0.86s" dur="0.34s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c5"><rect x="0" y="106" width="0" height="24"><animate attributeName="width" from="0" to="400" begin="1.22s" dur="0.40s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c6"><rect x="0" y="130" width="0" height="24"><animate attributeName="width" from="0" to="390" begin="1.64s" dur="0.38s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c7"><rect x="0" y="154" width="0" height="24"><animate attributeName="width" from="0" to="370" begin="2.04s" dur="0.36s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c8"><rect x="0" y="178" width="0" height="24"><animate attributeName="width" from="0" to="250" begin="2.42s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c9"><rect x="0" y="202" width="0" height="24"><animate attributeName="width" from="0" to="370" begin="2.72s" dur="0.36s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c10"><rect x="0" y="232" width="0" height="20"><animate attributeName="width" from="0" to="130" begin="3.14s" dur="0.18s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c11"><rect x="0" y="256" width="0" height="24"><animate attributeName="width" from="0" to="530" begin="3.34s" dur="0.46s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c12"><rect x="0" y="280" width="0" height="24"><animate attributeName="width" from="0" to="400" begin="3.82s" dur="0.36s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c13"><rect x="0" y="304" width="0" height="24"><animate attributeName="width" from="0" to="310" begin="4.20s" dur="0.30s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c14"><rect x="0" y="328" width="0" height="24"><animate attributeName="width" from="0" to="380" begin="4.52s" dur="0.34s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c15"><rect x="0" y="352" width="0" height="24"><animate attributeName="width" from="0" to="400" begin="4.88s" dur="0.36s" fill="freeze" /></rect></clipPath>
+  </defs>
+
+  <g xml:space="preserve">
+    <text x="8" y="28" class="font title" clip-path="url(#c1)">vasu@github</text>
+    <text x="8" y="48" class="font sep" clip-path="url(#c2)">───────────</text>
+    <text x="8" y="76" class="font" clip-path="url(#c3)"><tspan class="key">Name</tspan>      <tspan class="muted">:</tspan> <tspan class="val">Goli Vasu</tspan></text>
+    <text x="8" y="100" class="font" clip-path="url(#c4)"><tspan class="key">Role</tspan>      <tspan class="muted">:</tspan> <tspan class="val">Software Developer</tspan></text>
+    <text x="8" y="124" class="font" clip-path="url(#c5)"><tspan class="key">Education</tspan> <tspan class="muted">:</tspan> <tspan class="val">AIML · SRKR Engineering College</tspan></text>
+    <text x="8" y="148" class="font" clip-path="url(#c6)"><tspan class="key">Focus</tspan>     <tspan class="muted">:</tspan> <tspan class="val">React, Node.js &amp; Clean Web UI</tspan></text>
+    <text x="8" y="172" class="font" clip-path="url(#c7)"><tspan class="key">Interests</tspan> <tspan class="muted">:</tspan> <tspan class="val">Chess · Music · Open Source</tspan></text>
+    <text x="8" y="196" class="font" clip-path="url(#c8)"><tspan class="key">Editor</tspan>    <tspan class="muted">:</tspan> <tspan class="val">Zed / VS Code</tspan></text>
+    <text x="8" y="220" class="font" clip-path="url(#c9)"><tspan class="key">Status</tspan>    <tspan class="muted">:</tspan> <tspan class="val">Turning dopamine into code</tspan></text>
+
+    <text x="8" y="246" class="font sep" clip-path="url(#c10)">───────────</text>
+    <text x="8" y="274" class="font" clip-path="url(#c11)"><tspan class="key">Languages</tspan> <tspan class="muted">:</tspan> <tspan class="val">C · C++ · Java · Python · JS · TS · HTML · CSS</tspan></text>
+    <text x="8" y="298" class="font" clip-path="url(#c12)"><tspan class="key">Frontend</tspan>  <tspan class="muted">:</tspan> <tspan class="val">React · TailwindCSS · shadcn/ui</tspan></text>
+    <text x="8" y="322" class="font" clip-path="url(#c13)"><tspan class="key">Backend</tspan>   <tspan class="muted">:</tspan> <tspan class="val">Node.js · Express.js</tspan></text>
+    <text x="8" y="346" class="font" clip-path="url(#c14)"><tspan class="key">Databases</tspan> <tspan class="muted">:</tspan> <tspan class="val">PostgreSQL · MySQL · MongoDB</tspan></text>
+    <text x="8" y="370" class="font" clip-path="url(#c15)"><tspan class="key">Tools</tspan>     <tspan class="muted">:</tspan> <tspan class="val">Git · GitHub · VS Code · Neovim</tspan></text>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="5.30s" dur="0.35s" fill="freeze" />
+    <rect x="8" y="388" width="22" height="10" rx="2" fill="#484F58"/>
+    <rect x="34" y="388" width="22" height="10" rx="2" fill="#FF7B72"/>
+    <rect x="60" y="388" width="22" height="10" rx="2" fill="#7EE787"/>
+    <rect x="86" y="388" width="22" height="10" rx="2" fill="#E3B341"/>
+    <rect x="112" y="388" width="22" height="10" rx="2" fill="#79C0FF"/>
+    <rect x="138" y="388" width="22" height="10" rx="2" fill="#A97CF8"/>
+    <rect x="164" y="388" width="22" height="10" rx="2" fill="#56D4DD"/>
+    <rect x="190" y="388" width="22" height="10" rx="2" fill="#E6EDF3"/>
+  </g>
+</svg>

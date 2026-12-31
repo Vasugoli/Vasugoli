@@ -1,24 +1,25 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fastfetch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fastfetch-light.svg" />
-    <img alt="vasu@github fastfetch terminal card" src="./assets/fastfetch-dark.svg" width="100%" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/OHRF8LZis06OiPDJby/giphy.gif" alt="angry cat meme" width="240" />
+    </td>
+    <td width="66%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/info-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/info-light.svg" />
+        <img alt="vasu@github profile and tech stack" src="./assets/info-dark.svg" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
-```text
-╭─ ~/stack ────────────────────────────────────────────────────────────╮
-│                                                                      │
-│  languages    C · C++ · Java · Python · JS · TS · HTML · CSS         │
-│  frontend     React · TailwindCSS · shadcn/ui                        │
-│  backend      Node.js · Express.js                                   │
-│  databases    PostgreSQL · MySQL · MongoDB                           │
-│  tools        Git · GitHub · VS Code · Neovim                        │
-│                                                                      │
-╰──────────────────────────────────────────────────────────────────────╯
-```
+<br />
 
-### `~/activity`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="~/activity" src="./assets/activity-dark.svg" width="100%" />
+</picture>
 
 <picture>
   <source
@@ -44,7 +45,13 @@
   />
 </div>
 
-### `~/projects`
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+  <img alt="~/projects" src="./assets/projects-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
   <a href="https://github.com/Vasugoli/customerSupportEnv">
