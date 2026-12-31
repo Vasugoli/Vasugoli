@@ -16,66 +16,33 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-  <img alt="~/activity" src="./assets/activity-dark.svg" width="100%" />
-</picture>
-
-<picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/pacman-contribution-graph-dark.svg"
+    srcset="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/github-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/pacman-contribution-graph.svg"
+    srcset="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/github-snake.svg"
   />
   <img
-    alt="Pacman contribution graph"
-    src="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/pacman-contribution-graph.svg"
+    alt="Snake contribution graph"
+    src="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/github-snake.svg"
     width="100%"
   />
 </picture>
 
-<div align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Vasugoli&theme=transparent&hide_border=true&stroke=A97CF8&ring=A97CF8&fire=A97CF8&currStreakLabel=A97CF8&sideNums=A97CF8&currStreakNum=A97CF8&dates=8B949E"
-    alt="GitHub streak stats"
-    width="78%"
-  />
-</div>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
-  <img alt="~/projects" src="./assets/projects-dark.svg" width="100%" />
-</picture>
-
-<div align="center">
-  <a href="https://github.com/Vasugoli/customerSupportEnv">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=Vasugoli&repo=customerSupportEnv&theme=transparent&hide_border=false&border_color=30363D&title_color=A97CF8&icon_color=A97CF8&text_color=8B949E"
-      alt="customerSupportEnv"
-      width="48%"
-    />
-  </a>
-  <a href="https://github.com/Vasugoli/levelup">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=Vasugoli&repo=levelup&theme=transparent&hide_border=false&border_color=30363D&title_color=A97CF8&icon_color=A97CF8&text_color=8B949E"
-      alt="levelup"
-      width="48%"
-    />
-  </a>
-</div>
-
 <br />
 
 <p align="center">
-  <a href="https://github.com/Vasugoli">github</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/goli-vasu-7769bb2b9/">linkedin</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:golivasu7@gmail.com">email</a>
+  <a href="https://github.com/Vasugoli">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=A97CF8" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/goli-vasu-7769bb2b9/">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=A97CF8" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:golivasu7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=A97CF8" alt="Email" />
+  </a>
 </p>
