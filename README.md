@@ -16,6 +16,14 @@
 <br />
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg" />
+  <img alt="IT WORKS ON MY MACHINE." src="./assets/quote-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/Vasugoli/Vasugoli/output/github-snake-dark.svg"
